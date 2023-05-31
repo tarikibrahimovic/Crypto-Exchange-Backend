@@ -23,7 +23,5 @@ public class EmailService implements EmailSender{
         mailMessage.setFrom("noreply@example.com");
 
         mailSender.send(mailMessage);
-
-        System.out.println("Email sent");
     }
 }
