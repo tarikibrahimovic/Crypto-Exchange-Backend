@@ -16,14 +16,11 @@ spring:
     port: 587
     username: ${MAIL_USERNAME}
     password: ${MAIL_PASSWORD}
-
-  cloudinary:
-    CLOUDINARY_URL: ${CLOUDINARY_URL}
-
     properties:
       mail:
         smtp:
           auth: true
           starttls:
             enable: true
-
+  cloudinary:
+    CLOUDINARY_URL: ${CLOUDINARY_URL}
